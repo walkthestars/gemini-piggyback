@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "gemini-piggyback capture",
+  "version": "0.1.0",
+  "description": "One-click capture of your own Gemini web session material for the local gemini-piggyback endpoint. Stores nothing itself; exports files you download.",
+  "permissions": ["cookies", "scripting", "downloads", "storage", "activeTab"],
+  "host_permissions": [
+    "https://gemini.google.com/*",
+    "https://geminiweb-pa.clients6.google.com/*",
+    "https://*.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "gemini-piggyback capture"
+  }
+}

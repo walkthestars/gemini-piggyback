@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { width: 300px; font-family: system-ui, sans-serif; padding: 10px; }
+      h1 { font-size: 14px; margin: 0 0 8px; }
+      button { margin: 4px 0; padding: 6px 10px; width: 100%; }
+      #status { font-size: 12px; white-space: pre-wrap; margin-top: 8px; }
+      .note { font-size: 11px; color: #555; }
+    </style>
+  </head>
+  <body>
+    <h1>gemini-piggyback capture</h1>
+    <button id="arm">1 · Arm capture on this tab</button>
+    <button id="export">2 · Send a prompt in Gemini, then Export</button>
+    <div id="status"></div>
+    <p class="note">
+      Exports to your Downloads folder: gemini-piggyback-capture.json,
+      gemini-piggyback-cookies.txt (raw header), gemini-piggyback-cookies-netscape.txt.
+      The extension stores no session values (counts/timestamps only).
+      Move the files into your repo's captures/ folder (gitignored).
+    </p>
+    <script src="tap.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
