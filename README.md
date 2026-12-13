@@ -1,5 +1,7 @@
 # gemini-piggyback
 
+Disclaimer: Use at your own risk. There is always a risk Google could ban your account for usage of this tool.
+
 A standalone client for the Gemini web app's `processSession` WebChannel
 protocol, with an OpenAI-compatible endpoint and a pseudo-tool-calling
 loop that pipes model output to a local rig executor. It speaks the
